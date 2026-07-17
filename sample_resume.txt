@@ -1,0 +1,23 @@
+Aakshat Agarwal — Data Analyst | AI/ML Enthusiast | Python Developer
+Jaipur, Rajasthan, India
+
+Professional Summary
+Data professional skilled in Python, SQL and BI tools (Power BI, Tableau), specialising in
+predictive modelling, ETL pipeline design and data-driven decision making. Experienced in
+building end-to-end machine-learning applications, dashboards and REST APIs.
+
+Projects
+- Breast Cancer Prediction Web App: ML classification pipeline (~96% accuracy) on a 569-sample
+  dataset using Scikit-learn, Pandas and NumPy; deployed a real-time Streamlit dashboard.
+- Fire Weather Index Prediction API: Flask REST API using Ridge Regression, optimised with
+  k-fold cross-validation, achieving sub-200ms inference.
+
+Technical Skills
+Python, SQL, Advanced Excel, Pandas, NumPy, Exploratory Data Analysis, Feature Engineering,
+Statistical Analysis, Scikit-learn, Logistic Regression, Ridge Regression, Model Evaluation,
+Power BI, Tableau, Matplotlib, Seaborn, Streamlit, ETL, MySQL, PostgreSQL, Flask, REST API,
+AWS EC2, AWS S3, Git, GitHub, Jupyter Notebook, VS Code.
+
+Education
+Master of Computer Applications (MCA), University of Rajasthan, 2024–Present
+Bachelor of Computer Applications (BCA), University of Rajasthan, 2021–2024

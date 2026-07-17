@@ -1,0 +1,24 @@
+Job Title: Data Analyst (Entry Level)
+
+About the role
+We are looking for a Data Analyst to turn raw data into clear, actionable insights for the
+business. You will work closely with product and operations teams to build dashboards, run
+analyses and support data-driven decisions.
+
+Responsibilities
+- Write and optimise SQL queries against MySQL and PostgreSQL databases.
+- Perform exploratory data analysis and statistical analysis in Python (Pandas, NumPy).
+- Build and maintain dashboards and KPI reports in Power BI or Tableau.
+- Design ETL pipelines to clean and transform data for reporting.
+- Support predictive modelling and A/B testing initiatives.
+- Communicate findings clearly to non-technical stakeholders.
+
+Required skills
+- Strong Python and SQL.
+- Experience with Pandas, NumPy and data visualization (Matplotlib, Seaborn).
+- Familiarity with business intelligence tools (Power BI, Tableau, Looker).
+- Understanding of statistics, A/B testing and feature engineering.
+- Bonus: exposure to machine learning, cloud (AWS), and building dashboards with Streamlit.
+
+Education
+Bachelor's degree in Computer Science, Statistics, or a related field.
