@@ -1,0 +1,49 @@
+{
+  "_comment": "Graded relevance benchmark. For each job description every candidate resume carries a grade: 3 = written for this role, 2 = right role but junior/partial, 1 = adjacent role with real overlap, 0 = unrelated. Ranking quality is scored with NDCG. The first version of this file used one correct resume per JD and every weighting scored 100%, so it could not distinguish between scoring rules at all. The near-miss and partial candidates exist to make the task discriminating.",
+  "adjacent": {
+    "data_analyst": ["bi_analyst", "data_engineer"],
+    "bi_analyst": ["data_analyst"],
+    "ml_engineer": ["data_engineer", "backend_engineer"],
+    "data_engineer": ["backend_engineer", "ml_engineer"],
+    "backend_engineer": ["devops_engineer", "data_engineer"],
+    "devops_engineer": ["backend_engineer"]
+  },
+  "roles": [
+    {
+      "id": "data_analyst",
+      "jd": "Data Analyst. You will turn raw business data into decisions. Day to day you will write SQL against our warehouse, build and maintain Power BI dashboards for commercial teams, run exploratory analysis in Python with pandas, and present findings to non-technical stakeholders. We care about clear communication and statistical judgement more than modelling depth. Experience with A/B testing and hypothesis testing is valued. Excel fluency expected for ad hoc work.",
+      "resume": "Business analyst with three years turning operational data into weekly commercial reporting. Built and owned twelve Power BI dashboards used by sales and finance leadership, replacing a manual Excel process that took two days a week. Strong SQL: window functions, CTEs, query tuning against a Snowflake warehouse. Use Python and pandas for exploratory analysis and ad hoc investigations. Ran an A/B test programme for pricing changes, including hypothesis testing and readouts to non-technical stakeholders. Comfortable presenting to leadership.",
+      "partial": "Recent graduate looking for analyst work. Completed coursework in statistics and an online certificate covering Excel and introductory SQL. Built a personal dashboard project charting public transport data. Some exposure to Python through university assignments. Keen to learn Power BI and develop stakeholder communication skills in a first commercial role."
+    },
+    {
+      "id": "ml_engineer",
+      "jd": "Machine Learning Engineer. You will take models from notebook to production. Responsibilities include feature engineering, training and evaluating models with scikit-learn and PyTorch, building model evaluation and cross-validation pipelines, containerising services with Docker, and deploying to AWS. You should understand model deployment, monitoring and MLOps practice. Python required. Experience with deep learning frameworks preferred.",
+      "resume": "Machine learning engineer focused on getting models past the notebook. Built training pipelines in scikit-learn and PyTorch with proper cross-validation and held-out evaluation, including calibration and threshold selection for cost-asymmetric problems. Heavy feature engineering on tabular data. Package models as Docker containers and deploy to AWS ECS behind a FastAPI service. Set up model monitoring for drift. Day-to-day Python; comfortable with deep learning where it earns its place.",
+      "partial": "Data science student with several Kaggle notebooks and a completed machine learning specialisation. Trained classification and regression models with scikit-learn and evaluated them with cross-validation. Familiar with pandas and numpy. Have read about model deployment and Docker but have not deployed a model to production or worked with cloud infrastructure yet."
+    },
+    {
+      "id": "backend_engineer",
+      "jd": "Backend Engineer. Build and operate the REST API behind our product. You will design endpoints, model data in PostgreSQL, write tests, and keep services healthy in production. Stack is Python with FastAPI and Flask, containerised with Docker and orchestrated on Kubernetes. Expect on-call. CI/CD experience required. This is a systems role, not an analytics one.",
+      "resume": "Backend engineer building REST APIs in Python. Designed and shipped a FastAPI service handling twelve thousand requests per minute, backed by PostgreSQL with careful indexing and migration discipline. Previously maintained a Flask monolith through its decomposition into microservices. Docker for packaging, Kubernetes for orchestration, GitLab CI/CD for delivery. Wrote the integration test suite. Carried the on-call pager for two years.",
+      "partial": "Junior developer with one year of experience. Built small Flask applications including a REST API for a college project backed by SQLite. Comfortable with Python and Git. Have used Docker to run other people's containers but have not written a Dockerfile for production or worked with Kubernetes or CI/CD pipelines."
+    },
+    {
+      "id": "data_engineer",
+      "jd": "Data Engineer. Own the ETL pipelines that feed our analytics. You will build and schedule data pipelines with Airflow, process large datasets with Spark, manage our data warehousing layer in BigQuery, and ensure data quality. Python and SQL are the working languages. Experience with Kafka for streaming ingestion is a plus. You will work with analysts but this is an engineering role.",
+      "resume": "Data engineer responsible for the ingestion layer of a retail analytics platform. Built and scheduled ETL pipelines in Airflow feeding a BigQuery data warehouse, processing roughly two terabytes daily with Spark. Added a Kafka streaming path for near-real-time inventory events. Wrote data quality checks that gate every load. Python and SQL daily. Partner closely with analysts but own the pipelines and data warehousing end to end.",
+      "partial": "Analyst moving toward engineering. Write a lot of SQL and have automated several reporting extracts with Python scripts on cron. Built a small ETL process moving CSV exports into Postgres. Have read the Airflow documentation and run it locally once. No experience with Spark, BigQuery or streaming systems yet."
+    },
+    {
+      "id": "bi_analyst",
+      "jd": "Business Intelligence Analyst. You will own our reporting layer and KPI definitions. Build dashboards in Tableau and Looker, define and document metrics, and work with the business to make reporting trustworthy. Strong SQL essential. Data visualization skill and an eye for what a chart is actually saying. This role is about business intelligence and reporting, not model building.",
+      "resume": "Business intelligence analyst owning the KPI layer for a subscription business. Built the Tableau and Looker reporting suite used across four departments and authored the metric definitions behind it, ending a long-running argument about what counts as an active customer. Strong SQL against Postgres and Snowflake. Care a great deal about data visualization and whether a chart supports the claim being made with it. Reporting and business intelligence focused.",
+      "partial": "Marketing coordinator who took over reporting duties. Maintain the weekly KPI spreadsheet and have built a handful of Tableau dashboards from templates a consultant left behind. Basic SQL — can edit an existing query but not write joins from scratch. Interested in moving into a dedicated business intelligence role."
+    },
+    {
+      "id": "devops_engineer",
+      "jd": "DevOps Engineer. Keep our infrastructure reliable and our deploys boring. You will manage AWS infrastructure including EC2, S3 and RDS, run Kubernetes clusters, build CI/CD pipelines, and improve observability. Linux fundamentals essential. Docker throughout. You will work with backend engineers but own the platform.",
+      "resume": "Platform engineer running production infrastructure on AWS. Manage EC2 fleets, S3 lifecycle policies and RDS instances across three environments. Operate Kubernetes clusters and built the CI/CD pipelines that deploy to them. Deep Linux fundamentals, Docker everywhere. Rebuilt observability so that on-call alerts map to user impact rather than CPU graphs. Work alongside backend engineers but own the platform itself.",
+      "partial": "IT support engineer comfortable on Linux servers. Manage a handful of EC2 instances and have set up S3 buckets for backups. Familiar with Docker for local development. Have not run Kubernetes in production or built a CI/CD pipeline, but automate routine tasks with shell scripts and want to move into a platform role."
+    }
+  ]
+}

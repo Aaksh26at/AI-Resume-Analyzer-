@@ -1,0 +1,131 @@
+{
+  "task": "rank resumes by graded relevance for each job description",
+  "grades": {
+    "3": "written for role",
+    "2": "right role, partial",
+    "1": "adjacent role",
+    "0": "unrelated"
+  },
+  "n_judged_pairs": 72,
+  "metric": "NDCG@5",
+  "sweep": [
+    {
+      "alpha": 0.0,
+      "ndcg_at_5": 0.9363300691699449,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.05,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.1,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.15,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.2,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.25,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.3,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.35,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.4,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.45,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.5,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.55,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.6,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.65,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.7,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.75,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.8,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.85,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.9,
+      "ndcg_at_5": 0.9460432406552163,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 0.95,
+      "ndcg_at_5": 0.946786762199229,
+      "top1_exact": 0.8333333333333334
+    },
+    {
+      "alpha": 1.0,
+      "ndcg_at_5": 0.9540936972127642,
+      "top1_exact": 0.8333333333333334
+    }
+  ],
+  "previous_alpha": 0.4,
+  "previous": {
+    "alpha": 0.4,
+    "ndcg_at_5": 0.9460432406552163,
+    "top1_exact": 0.8333333333333334
+  },
+  "chosen_alpha": 1.0,
+  "best": {
+    "alpha": 1.0,
+    "ndcg_at_5": 0.9540936972127642,
+    "top1_exact": 0.8333333333333334
+  },
+  "caveat": "Hand-written benchmark: six roles, twelve resumes, relevance grades assigned by the author. Enough to choose between scoring rules and to catch a badly behaved one. Nowhere near enough to claim general accuracy on real resumes, and the grades encode one person's judgement of what 'adjacent' means."
+}
